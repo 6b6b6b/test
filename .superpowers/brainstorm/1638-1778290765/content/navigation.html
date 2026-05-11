@@ -1,0 +1,79 @@
+<h2>后台管理系统导航结构</h2>
+<p class="subtitle">请确认整体布局和页面结构是否满足需求</p>
+
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">侧边导航设计</div>
+    <div class="mockup-body">
+      <div style="display: flex; min-height: 480px;">
+        <div class="mock-sidebar" style="width: 220px; flex-shrink: 0; padding: 16px 0;">
+          <div style="font-size: 16px; font-weight: 600; padding: 0 20px 20px; color: var(--color-primary);">📦 商品管理</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; background: var(--color-primary); color: white; font-size: 13px;">商品管理</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; font-size: 13px; opacity: 0.7;">分类管理</div>
+          <div style="font-size: 16px; font-weight: 600; padding: 24px 20px 12px; color: var(--color-primary);">🎁 促销管理</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; font-size: 13px; opacity: 0.7;">促销活动</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; font-size: 13px; opacity: 0.7;">优惠券</div>
+          <div style="font-size: 16px; font-weight: 600; padding: 24px 20px 12px; color: var(--color-primary);">📦 套餐管理</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; font-size: 13px; opacity: 0.7;">套餐列表</div>
+          <div style="font-size: 16px; font-weight: 600; padding: 24px 20px 12px; color: var(--color-primary);">💰 收入管理</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; font-size: 13px; opacity: 0.7;">收入明细</div>
+          <div style="margin: 0 12px 8px; padding: 8px 12px; border-radius: 6px; font-size: 13px; opacity: 0.7;">每日汇总</div>
+        </div>
+        <div class="mock-content" style="flex: 1; padding: 20px;">
+          <div style="font-size: 18px; font-weight: 600; margin-bottom: 4px;">商品管理</div>
+          <div class="placeholder" style="height: 28px; width: 200px; margin-bottom: 16px;"></div>
+          <div style="display: flex; gap: 8px; margin-bottom: 16px;">
+            <button class="mock-button" style="width: auto;">+ 新增商品</button>
+            <button class="mock-button" style="width: auto; opacity: 0.6;">批量上下架</button>
+          </div>
+          <div class="placeholder" style="height: 280px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mockup">
+    <div class="mockup-header">顶部导航设计（备选）</div>
+    <div class="mockup-body">
+      <div style="min-height: 480px;">
+        <div class="mock-nav" style="display: flex; justify-content: space-between; align-items: center; padding: 0 20px; height: 52px;">
+          <div style="display: flex; gap: 32px;">
+            <span style="font-weight: 600; color: var(--color-primary); border-bottom: 2px solid var(--color-primary); padding: 4px 0;">商品管理</span>
+            <span style="opacity: 0.6;">促销管理</span>
+            <span style="opacity: 0.6;">套餐管理</span>
+            <span style="opacity: 0.6;">收入管理</span>
+          </div>
+          <span style="opacity: 0.6; font-size: 13px;">商家名称 ▼</span>
+        </div>
+        <div style="padding: 20px;">
+          <div style="font-size: 18px; font-weight: 600; margin-bottom: 4px;">商品管理</div>
+          <div class="placeholder" style="height: 28px; width: 200px; margin-bottom: 16px;"></div>
+          <div style="display: flex; gap: 8px; margin-bottom: 16px;">
+            <button class="mock-button" style="width: auto;">+ 新增商品</button>
+            <button class="mock-button" style="width: auto; opacity: 0.6;">批量上下架</button>
+          </div>
+          <div class="placeholder" style="height: 280px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h3 style="margin-top: 32px;">选择你喜欢的布局方案</h3>
+
+<div class="options">
+  <div class="option" data-choice="sidebar" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>侧边导航</h3>
+      <p>左侧固定导航栏，适合功能菜单较多、需要展开子菜单的场景</p>
+    </div>
+  </div>
+  <div class="option" data-choice="topbar" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>顶部导航</h3>
+      <p>顶部水平导航，内容区更宽，适合菜单较少、注重内容展示的场景</p>
+    </div>
+  </div>
+</div>

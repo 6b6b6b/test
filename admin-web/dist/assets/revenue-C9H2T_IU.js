@@ -1,0 +1,1 @@
+import{r as t}from"./request-BFD8cI-k.js";const s=e=>t.get("/revenue/records",{params:e}),a=e=>t.post("/revenue/records",e),o=e=>t.get("/revenue/daily-summary",{params:e}),n=()=>t.get("/revenue/stats");export{o as a,s as b,a as c,n as g};

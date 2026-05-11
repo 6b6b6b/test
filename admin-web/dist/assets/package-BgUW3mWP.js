@@ -1,0 +1,1 @@
+import{r as e}from"./request-BFD8cI-k.js";const c=a=>e.get("/packages",{params:a}),g=a=>e.get(`/packages/${a}`),k=a=>e.post("/packages",a),p=(a,s)=>e.put(`/packages/${a}`,s),o=a=>e.delete(`/packages/${a}`);export{g as a,k as c,o as d,c as g,p as u};

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Users/wxw/.claude/plugins/cache/claude-plugins-official/superpowers/5.1.0/skills/brainstorming/scripts/start-server.sh *)",
+      "Read(//c/Users/wxw/AppData/Local/JetBrains/**)",
+      "Read(//c/Users/wxw/.sdkman/candidates/**)",
+      "Read(//c/Users/wxw/scoop/apps/**)",
+      "Bash(npm install *)",
+      "Bash(npm -v)",
+      "Read(//c/Program Files/Java\" 2>/dev/**)",
+      "Bash(npm run *)",
+      "Bash(java -version)",
+      "Bash(where java *)",
+      "Read(//c/Program Files/Java//**)",
+      "Bash(mysql --version)",
+      "Bash(sc query *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Users/wxw/.jdks/**)",
+      "Read(//c/Users/wxw/**)",
+      "Read(//c/xampp/mysql/**)",
+      "Read(//c/laragon/bin/**)",
+      "Read(//c/c/Users/wxw/IdeaProjects/generator-master/generator-master/newTest/**)",
+      "Read(//c/c/Users/wxw/IdeaProjects/generator-master/generator-master/newTest/.mvn/wrapper/**)",
+      "Bash(export JAVA_HOME=\"/c/Users/wxw/.jdks/jbr-17.0.8\")",
+      "Bash(./mvnw spring-boot:run)",
+      "Bash(pkill -f \"spring-boot\")",
+      "Bash(pkill -f \"AdminApplication\")",
+      "Bash(rm -rf data)"
+    ]
+  }
+}

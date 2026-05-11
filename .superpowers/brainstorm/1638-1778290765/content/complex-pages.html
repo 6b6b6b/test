@@ -1,0 +1,273 @@
+<h2>三个核心复杂页面设计</h2>
+<p class="subtitle">促销创建、套餐配置、收入看板 —— 看看布局是否合理</p>
+
+<div class="mockup" style="margin-bottom: 28px;">
+  <div class="mockup-header">页面一：创建/编辑促销活动（满减示例）</div>
+  <div class="mockup-body">
+    <div style="background: white; border-radius: 8px; padding: 24px;">
+      <!-- 基础信息 -->
+      <div style="margin-bottom: 24px;">
+        <div style="font-weight: 600; font-size: 14px; margin-bottom: 16px; color: #333;">活动基本信息</div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+          <div>
+            <div style="font-size: 12px; color: #999; margin-bottom: 4px;">活动名称 *</div>
+            <input class="mock-input" style="width: 100%;" placeholder="如：五一促销">
+          </div>
+          <div>
+            <div style="font-size: 12px; color: #999; margin-bottom: 4px;">活动类型 *</div>
+            <input class="mock-input" style="width: 100%;" placeholder="满减">
+          </div>
+          <div>
+            <div style="font-size: 12px; color: #999; margin-bottom: 4px;">开始时间 *</div>
+            <input class="mock-input" style="width: 100%;" placeholder="2026-05-10 00:00">
+          </div>
+          <div>
+            <div style="font-size: 12px; color: #999; margin-bottom: 4px;">结束时间 *</div>
+            <input class="mock-input" style="width: 100%;" placeholder="2026-05-17 23:59">
+          </div>
+        </div>
+      </div>
+
+      <div style="height: 1px; background: #f0f0f0; margin-bottom: 24px;"></div>
+
+      <!-- 规则配置 -->
+      <div style="margin-bottom: 24px;">
+        <div style="font-weight: 600; font-size: 14px; margin-bottom: 16px; color: #333;">促销规则 <span style="font-weight: 400; color: #999; font-size: 12px;">（可添加多条）</span></div>
+
+        <!-- 规则条目1 -->
+        <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 12px; background: #fafafa; padding: 12px; border-radius: 8px;">
+          <span style="font-size: 12px; color: #666; white-space: nowrap;">规则 1</span>
+          <input class="mock-input" style="width: 120px;" placeholder="满 200 元">
+          <span style="color: #999;">→</span>
+          <input class="mock-input" style="width: 140px;" placeholder="减 30 元">
+          <span style="color: #ff4d4f; font-size: 20px; cursor: pointer;">×</span>
+        </div>
+
+        <!-- 规则条目2 -->
+        <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 12px; background: #fafafa; padding: 12px; border-radius: 8px;">
+          <span style="font-size: 12px; color: #666; white-space: nowrap;">规则 2</span>
+          <input class="mock-input" style="width: 120px;" placeholder="满 500 元">
+          <span style="color: #999;">→</span>
+          <input class="mock-input" style="width: 140px;" placeholder="减 80 元">
+          <span style="color: #ff4d4f; font-size: 20px; cursor: pointer;">×</span>
+        </div>
+
+        <button class="mock-button" style="width: auto;">+ 添加规则</button>
+      </div>
+
+      <div style="height: 1px; background: #f0f0f0; margin-bottom: 24px;"></div>
+
+      <!-- 适用商品 -->
+      <div style="margin-bottom: 20px;">
+        <div style="font-weight: 600; font-size: 14px; margin-bottom: 12px; color: #333;">适用商品</div>
+        <div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+          <span style="display: inline-block; background: #e6f7ff; color: #1890ff; padding: 4px 12px; border-radius: 4px; font-size: 12px;">全场通用（默认）</span>
+        </div>
+        <div style="font-size: 12px; color: #1890ff; cursor: pointer;">+ 选择指定商品</div>
+      </div>
+
+      <!-- 底按钮 -->
+      <div style="display: flex; gap: 12px; justify-content: flex-end; padding-top: 16px; border-top: 1px solid #f0f0f0;">
+        <button class="mock-button" style="width: auto; opacity: 0.6;">取消</button>
+        <button class="mock-button" style="width: auto; background: var(--color-primary); color: white;">保存活动</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr style="margin: 32px 0; border-color: #f0f0f0;">
+
+<div class="mockup" style="margin-bottom: 28px;">
+  <div class="mockup-header">页面二：创建/编辑套餐（组合套餐）</div>
+  <div class="mockup-body">
+    <div style="background: white; border-radius: 8px; padding: 24px;">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px;">
+        <div>
+          <div style="font-size: 12px; color: #999; margin-bottom: 4px;">套餐名称 *</div>
+          <input class="mock-input" style="width: 100%;" placeholder="如：家庭装超值组合">
+        </div>
+        <div>
+          <div style="font-size: 12px; color: #999; margin-bottom: 4px;">套餐类型 *</div>
+          <input class="mock-input" style="width: 100%;" placeholder="组合套餐">
+        </div>
+      </div>
+
+      <div style="margin-bottom: 24px;">
+        <div style="font-weight: 600; font-size: 14px; margin-bottom: 16px; color: #333;">捆绑商品</div>
+
+        <!-- 商品行 -->
+        <div style="display: flex; gap: 16px; align-items: center; margin-bottom: 12px; background: #fafafa; padding: 12px 16px; border-radius: 8px;">
+          <div style="flex:2;">
+            <div style="font-size: 11px; color: #999; margin-bottom: 2px;">商品</div>
+            <input class="mock-input" style="width: 100%;" placeholder="点击选择商品">
+          </div>
+          <div style="flex:1;">
+            <div style="font-size: 11px; color: #999; margin-bottom: 2px;">数量</div>
+            <input class="mock-input" style="width: 80px;" placeholder="2">
+          </div>
+          <div style="flex:1;">
+            <div style="font-size: 11px; color: #999; margin-bottom: 2px;">原价</div>
+            <span style="color: #999; font-size: 13px;">¥328.00</span>
+          </div>
+          <span style="color: #ff4d4f; font-size: 18px; cursor: pointer;">×</span>
+        </div>
+        <div style="display: flex; gap: 16px; align-items: center; margin-bottom: 12px; background: #fafafa; padding: 12px 16px; border-radius: 8px;">
+          <div style="flex:2;">
+            <div style="font-size: 11px; color: #999; margin-bottom: 2px;">商品</div>
+            <input class="mock-input" style="width: 100%;" placeholder="点击选择商品">
+          </div>
+          <div style="flex:1;">
+            <div style="font-size: 11px; color: #999; margin-bottom: 2px;">数量</div>
+            <input class="mock-input" style="width: 80px;" placeholder="1">
+          </div>
+          <div style="flex:1;">
+            <div style="font-size: 11px; color: #999; margin-bottom: 2px;">原价</div>
+            <span style="color: #999; font-size: 13px;">¥188.00</span>
+          </div>
+          <span style="color: #ff4d4f; font-size: 18px; cursor: pointer;">×</span>
+        </div>
+
+        <button class="mock-button" style="width: auto;">+ 添加商品</button>
+
+        <div style="display: flex; gap: 16px; align-items: center; margin-top: 16px; background: #fffbe6; border: 1px solid #ffe58f; padding: 12px 16px; border-radius: 8px;">
+          <span style="font-weight: 600; font-size: 13px;">原价合计：¥516.00</span>
+          <span style="color: #999;">→</span>
+          <span style="font-weight: 600; font-size: 16px; color: #f5222d;">套餐价：¥</span>
+          <input class="mock-input" style="width: 120px;" placeholder="399.00">
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 12px; justify-content: flex-end; padding-top: 16px; border-top: 1px solid #f0f0f0;">
+        <button class="mock-button" style="width: auto; opacity: 0.6;">取消</button>
+        <button class="mock-button" style="width: auto; background: var(--color-primary); color: white;">保存套餐</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr style="margin: 32px 0; border-color: #f0f0f0;">
+
+<div class="mockup" style="margin-bottom: 28px;">
+  <div class="mockup-header">页面三：收入看板</div>
+  <div class="mockup-body">
+    <div style="background: white; border-radius: 8px; padding: 24px;">
+      <!-- 统计卡片行 -->
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px;">
+        <div style="background: #f0f9ff; border: 1px solid #bae7ff; border-radius: 8px; padding: 16px;">
+          <div style="font-size: 11px; color: #666;">今日收入</div>
+          <div style="font-size: 24px; font-weight: 700; color: #1890ff; margin: 4px 0;">¥12,580</div>
+          <div style="font-size: 11px; color: #52c41a;">↑ 12% vs 昨日</div>
+        </div>
+        <div style="background: #f6ffed; border: 1px solid #b7eb8f; border-radius: 8px; padding: 16px;">
+          <div style="font-size: 11px; color: #666;">今日订单</div>
+          <div style="font-size: 24px; font-weight: 700; color: #52c41a; margin: 4px 0;">86</div>
+          <div style="font-size: 11px; color: #52c41a;">↑ 8% vs 昨日</div>
+        </div>
+        <div style="background: #fff7e6; border: 1px solid #ffd591; border-radius: 8px; padding: 16px;">
+          <div style="font-size: 11px; color: #666;">本周收入</div>
+          <div style="font-size: 24px; font-weight: 700; color: #fa8c16; margin: 4px 0;">¥68,320</div>
+          <div style="font-size: 11px; color: #52c41a;">较上周 +5.2%</div>
+        </div>
+        <div style="background: #f9f0ff; border: 1px solid #d3adf7; border-radius: 8px; padding: 16px;">
+          <div style="font-size: 11px; color: #666;">本月净利润</div>
+          <div style="font-size: 24px; font-weight: 700; color: #722ed1; margin: 4px 0;">¥156,400</div>
+          <div style="font-size: 11px; color: #52c41a;">↑ 18.6% vs 上月</div>
+        </div>
+      </div>
+
+      <!-- 图表区 -->
+      <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px;">
+        <div style="border: 1px solid #f0f0f0; border-radius: 8px; padding: 16px;">
+          <div style="font-weight: 600; font-size: 13px; margin-bottom: 12px;">近7天收入趋势</div>
+          <div style="height: 200px; background: linear-gradient(180deg, rgba(24,144,255,0.06) 0%, rgba(24,144,255,0.02) 100%); border-radius: 4px; display: flex; align-items: flex-end; padding: 16px; gap: 12px;">
+            <div style="flex:1; height: 35%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+            <div style="flex:1; height: 52%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+            <div style="flex:1; height: 48%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+            <div style="flex:1; height: 70%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+            <div style="flex:1; height: 65%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+            <div style="flex:1; height: 82%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+            <div style="flex:1; height: 78%; background: linear-gradient(180deg, #1890ff, #69c0ff); border-radius: 4px 4px 0 0; opacity: 0.8;"></div>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-size: 10px; color: #999; padding: 4px 16px;">
+            <span>5/3</span><span>5/4</span><span>5/5</span><span>5/6</span><span>5/7</span><span>5/8</span><span>5/9</span>
+          </div>
+        </div>
+        <div style="border: 1px solid #f0f0f0; border-radius: 8px; padding: 16px;">
+          <div style="font-weight: 600; font-size: 13px; margin-bottom: 12px;">商品销售排行 Top 5</div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="width: 20px; height: 20px; border-radius: 50%; background: #f5222d; color: white; font-size: 11px; display: flex; align-items: center; justify-content: center;">1</span>
+              <span style="flex:1; font-size: 13px;">农夫山泉矿泉水 550ml</span>
+              <span style="font-weight: 600; font-size: 13px;">¥4,280</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="width: 20px; height: 20px; border-radius: 50%; background: #fa8c16; color: white; font-size: 11px; display: flex; align-items: center; justify-content: center;">2</span>
+              <span style="flex:1; font-size: 13px;">康师傅方便面 红烧牛肉味</span>
+              <span style="font-weight: 600; font-size: 13px;">¥3,650</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="width: 20px; height: 20px; border-radius: 50%; background: #faad14; color: white; font-size: 11px; display: flex; align-items: center; justify-content: center;">3</span>
+              <span style="flex:1; font-size: 13px;">伊利纯牛奶 250ml*24盒</span>
+              <span style="font-weight: 600; font-size: 13px;">¥3,120</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="width: 20px; height: 20px; border-radius: 50%; background: #bbb; color: white; font-size: 11px; display: flex; align-items: center; justify-content: center;">4</span>
+              <span style="flex:1; font-size: 13px;">维达抽纸 3层120抽*10包</span>
+              <span style="font-weight: 600; font-size: 13px;">¥2,840</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="width: 20px; height: 20px; border-radius: 50%; background: #bbb; color: white; font-size: 11px; display: flex; align-items: center; justify-content: center;">5</span>
+              <span style="flex:1; font-size: 13px;">海天酱油 金标生抽 500ml</span>
+              <span style="font-weight: 600; font-size: 13px;">¥2,560</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 日期筛选 + 导出 -->
+      <div style="display: flex; gap: 8px; margin-top: 16px; justify-content: flex-end;">
+        <input class="mock-input" style="width: 140px;" placeholder="起始日期">
+        <span style="line-height: 32px; color: #999;">—</span>
+        <input class="mock-input" style="width: 140px;" placeholder="结束日期">
+        <button class="mock-button" style="width: auto;">查询</button>
+        <button class="mock-button" style="width: auto; opacity: 0.6;">导出报表</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top: 24px;">
+  <h3>这三个页面的设计可以吗？</h3>
+  <p style="color: #888; font-size: 13px;">重点关注布局和信息结构，细节样式后续可以用 Element Plus 组件实现</p>
+</div>
+
+<div class="options" data-multiselect>
+  <div class="option" data-choice="promotion" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>促销创建页 OK</h3>
+      <p>基础信息 + 规则可添加 + 适用商品选择，结构合理</p>
+    </div>
+  </div>
+  <div class="option" data-choice="package" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>套餐配置页 OK</h3>
+      <p>动态添加商品 + 自动计算原价 + 设置套餐价，结构合理</p>
+    </div>
+  </div>
+  <div class="option" data-choice="dashboard" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>收入看板 OK</h3>
+      <p>统计卡片 + 趋势图 + 销售排行 + 日期筛选，结构合理</p>
+    </div>
+  </div>
+  <div class="option" data-choice="adjust" onclick="toggleSelect(this)">
+    <div class="letter">D</div>
+    <div class="content">
+      <h3>某个页面需要调整</h3>
+      <p>请在终端里告诉我具体要改什么</p>
+    </div>
+  </div>
+</div>
